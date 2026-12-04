@@ -1,3 +1,9 @@
+## [2.0.1](https://github.com/DasRed/esbuild-plugin-clear/compare/v2.0.0...v2.0.1) (2026-12-04)
+
+### Bug Fixes
+
+* adding step by step guide link ([486b1ea](https://github.com/DasRed/esbuild-plugin-clear/commit/486b1eaf1301b2f48244f9c821afc3708679a46a))
+
 ## [2.0.0](https://github.com/DasRed/esbuild-plugin-clear/compare/v1.0.3...v2.0.0) (2026-11-24)
 
 ### ⚠ BREAKING CHANGES
