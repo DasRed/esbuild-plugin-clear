@@ -6,6 +6,9 @@ Ships as ESM and CommonJS with TypeScript types.
 Documentation: https://www.marco-starker.de/en/projects/esbuild-plugin-clear/docs
 (Deutsch: https://www.marco-starker.de/de/projekte/esbuild-plugin-clear/doku)
 
+New to esbuild? From installing it to a build script with plugins: https://www.marco-starker.de/en/guides/install-esbuild
+(Deutsch: https://www.marco-starker.de/de/anleitungen/install-esbuild)
+
 ## Quick start
 
 ```bash
